@@ -23,7 +23,8 @@ The wiring diagram for the robot electronics is as shown below,
 ![robotschematic](./images/deskBotSchematic.png)
 
 
-# The final product
+# The current protype
+
 ![DeskBot](./images/deskbot.jpg)
 
 
