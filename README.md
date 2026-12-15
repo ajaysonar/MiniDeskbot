@@ -5,7 +5,13 @@ An [XIA0 ESP32S3 Sense](https://www.seeedstudio.com/XIAO-ESP32S3-Sense-p-5639.ht
 
 # CAD design
 
-The robot enclosure has two main parts, the bottom chassis which houses the two double shaft N20 worm gear motors with encoders and a LiPo battery charger. The encoders are not used in this version yet, but will be in the future. The upper cabin houses a LiPo battery, XIAO ESP32S3 microcontroller and a TB6621FBG dual motor driver.
+The robot enclosure has two main parts, the bottom chassis which houses the two double shaft N20 worm gear motors with encoders and a LiPo battery charger. The encoders are not used in this version yet, but will be in the future. The chassis assembly is shown below,
+
+![Chassis](./images/chassis.jpg)
+
+The upper cabin houses a LiPo battery, XIAO ESP32S3 microcontroller and a TB6621FBG dual motor driver (Figure below),
+
+![Cabin](./images/cabin.jpg)
 
 # The final product
 ![DeskBot](./images/deskbot.jpg)
