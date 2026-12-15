@@ -23,7 +23,8 @@ The wiring diagram for the robot electronics is as shown below,
 ![robotschematic](./images/deskBotSchematic.png)
 
 # Robot assembly video
-![Link to Youtube video](https://youtu.be/6mLbienhJSI)
+
+[![Watch the video](https://youtu.be/6mLbienhJSI)](https://youtu.be/6mLbienhJSI)
 
 # The current protype
 
