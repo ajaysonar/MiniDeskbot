@@ -12,9 +12,14 @@ The robot enclosure has two main parts, the bottom chassis which houses the two 
 
 The upper cabin houses a LiPo battery, XIAO ESP32S3 microcontroller and a TB6621FBG dual motor driver (Figure below),
 
-![Cabin](./images/cabin.jpg)
 ![cabinCAD](./images/cabinCAD.png)
 ![cabinCAD2](./images/cabinCAD2.png)
+![Cabin](./images/cabin.jpg)
+
+# Hardware and wiring diagram
+
+The wiring diagram for the robot electronics is as shown below,
+
 
 
 # The final product
