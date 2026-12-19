@@ -18,11 +18,15 @@ The upper cabin houses a LiPo battery, XIAO ESP32S3 microcontroller and a TB6621
 ![cabinCAD2](./images/cabinCAD2.png)
 ![Cabin](./images/cabin.jpg)
 
-# Hardware and wiring diagram
+# Wiring diagram
 
 The wiring diagram for the robot electronics is as shown below,
 
 ![robotschematic](./images/deskBotSchematic.png)
+
+Wiring diagram for the remote,
+
+![remoteschematic](./images/RemoteSchematic.png)
 
 # Robot assembly video
 
