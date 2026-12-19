@@ -36,8 +36,9 @@ Wiring diagram for the remote,
 
 ![DeskBot](./images/deskbot.jpg)
 
+# Firmwware
 
-[Transmitter code](./firmware/ESP32S2_Reverse_TFT_Tx_V2.ino)
-
-[Dual Motor Driver](https://github.com/sparkfun/Motor_Driver-Dual_TB6612FNG.git)
+- [Transmitter code](./firmware/ESP32S2_Reverse_TFT_Tx_V2.ino)
+- [Receiver code](./firmware/ESP32S3_XIAO_Rx_V2.ino)
+<!-- [Dual Motor Driver](https://github.com/sparkfun/Motor_Driver-Dual_TB6612FNG.git) --!>
 
